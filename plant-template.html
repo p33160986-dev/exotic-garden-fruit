@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Plant Info</title>
+  <link rel="stylesheet" href="#">
+  <style>
+    body { font-family: Arial, sans-serif; padding:20px; max-width:900px; margin:0 auto; }
+    .header { display:flex; gap:16px; align-items:center; }
+    img { max-width:320px; border-radius:12px; box-shadow:0 6px 18px rgba(0,0,0,0.08); }
+    .controls { margin-top:12px; }
+    button { padding:10px 14px; margin-right:8px; border-radius:8px; cursor:pointer; }
+    .back { margin-top:20px; display:inline-block; }
+  </style>
+</head>
+<body>
+  <div id="content">
+    <div class="header">
+      <div>
+        <h2 id="plant-name">Plant Name</h2>
+        <div id="plant-local-name" style="color:#666"></div>
+      </div>
+    </div>
+
+    <div style="margin-top:14px;">
+      <img id="plant-image" src="images/rose.jpg" alt="Plant photo">
+    </div>
+
+    <p id="plant-description" style="margin-top:14px; font-size:16px; line-height:1.5;">
+      Description will load here...
+    </p>
+
+    <div class="controls">
+      <button id="listen-btn">🔊 Listen</button>
+      <button id="download-audio" style="display:none;">⬇ Download audio (advanced)</button>
+      <button id="change-lang">Change Language</button>
+    </div>
+
+    <a class="back" href="index.html">← Back to languages</a>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

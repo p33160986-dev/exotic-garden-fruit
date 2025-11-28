@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Select Language - Exotic Garden</title>
+  <style>
+    body { font-family: Arial, sans-serif; text-align:center; padding:40px;}
+    .btn { padding:12px 20px; margin:10px; font-size:18px; border-radius:8px; cursor:pointer; }
+    .card { display:inline-block; padding:20px; border-radius:10px; box-shadow:0 4px 12px rgba(0,0,0,0.08);}
+  </style>
+</head>
+<body>
+  <div class="card">
+    <h1>Welcome to the Exotic Plant Garden</h1>
+    <p>Select your language / अपनी भाषा चुनें / നിങ്ങളുടെ ഭാഷ തിരഞ്ഞെടുക്കുക</p>
+
+    <!-- These links open the same template page but pass a language and plant param -->
+    <!-- Example: open template for the "rose" plant in English -->
+    <div>
+      <button class="btn" onclick="location.href='plant-template.html?lang=en&plant=rose'">English</button>
+      <button class="btn" onclick="location.href='plant-template.html?lang=hi&plant=rose'">हिन्दी</button>
+      <button class="btn" onclick="location.href='plant-template.html?lang=ml&plant=rose'">മലയാളം</button>
+    </div>
+
+    <p style="margin-top:18px; font-size:13px; color:#666">
+      Tip: replace `plant=rose` with other plant IDs (bee-type) when you add more plants.
+    </p>
+  </div>
+</body>
+</html>
